@@ -1,0 +1,24 @@
+id,lat,lon,tags
+node/577538921,43.5779894,16.2154391,communication:fm=yes;communication:television=dvb-t2;ele=701;height=83;importance=regional;man_made=tower;name=Labinštica;operator=Odašiljači i veze d.o.o.;start_date=1963;tower:construction=guyed_tube;tower:type=communication
+node/581063701,43.4977324,16.2690995,communication:mobile_phone=yes;man_made=mast;tower:construction=lattice;tower:type=communication
+node/1629947142,43.443554,16.140525,communication:television=dvb-t2;description=UHF E33 MUX-M1;frequency=570 MHz;man_made=mast;name=Drvenik Veli;name:it=Zirona Grande;operator=Odašiljači i veze d.o.o.;tower:type=communication
+node/3981922392,43.5087001,16.4255416,communication:radio=yes;man_made=antenna;name=Marjan
+node/4872205135,43.5200922,16.4500274,frequency=162 MHz;man_made=antenna;name=AIS 1818;ref=1818;source=www.marinetraffic.com;type=AIS
+node/6090046262,43.580644,16.3186422,man_made=tower;tower:type=communication
+node/7342755040,43.5117572,16.2470381,communication:microwave=yes;communication:mobile_phone=yes;communication:television=dvb-t2;description=UHF E33 MUX-M1;ele=14;frequency=570 MHz;height=15;man_made=mast;name=Trogir - Brodotrogir;operator=Odašiljači i veze d.o.o.;ref=D08;tower:construction=guyed_lattice;tower:type=communication
+node/8075478808,43.6383196,16.1768129,communication:television=dvb-t2;ele=213;height=20;man_made=mast;name=Primorski Dolac;operator=Odašiljači i veze d.o.o.;tower:type=communication
+node/8111874089,43.5780918,16.2149022,communication:radio=yes;man_made=mast;tower:type=communication
+node/8148393908,43.4836051,16.1139435,communication:television=dvb-t2;description=UHF E33 MUX-M1;frequency=570 MHz;man_made=mast;name=Vinišće;operator=Odašiljači i veze d.o.o.;tower:type=communication
+node/8265229536,43.5276201,16.2078147,communication:fm=yes;ele=444;frequency=95.6 MHz;height=15;man_made=mast;name=Radio Trogir;tower:construction=guyed_tube;tower:type=communication
+node/8544519111,43.4981833,16.2685972,communication:mobile_phone=yes;man_made=mast;tower:construction=lattice;tower:type=communication
+node/9327186051,43.5807844,16.3186468,man_made=tower;tower:type=communication
+node/9328396736,43.5185973,16.4447429,man_made=mast;tower:type=lighting
+node/9328396737,43.5197144,16.4447676,man_made=mast;tower:type=lighting
+node/9328396738,43.5197423,16.4436014,man_made=mast;tower:type=lighting
+node/9328396739,43.5185939,16.4435906,man_made=mast;tower:type=lighting
+node/9353088302,43.5496633,16.4149223,man_made=mast
+node/9883707433,43.5366517,16.2985166,communication:mobile_phone=yes;man_made=mast;tower:type=communication
+node/10572856652,43.499895,16.3336433,communication:4g=yes;communication:4g+=yes;communication:lte=yes;communication:mobile_phone=yes;man_made=mast;operator=T-Hrvatski Telekom;operator:MNC=01;tower:construction=lattice;tower:type=communication
+node/10572863672,43.4884571,16.2606212,communication:4g=yes;communication:4g+=yes;communication:lte=yes;communication:mobile_phone=yes;man_made=mast;operator=T-Hrvatski Telekom;operator:MNC=01;tower:construction=lattice;tower:type=communication
+node/10572940383,43.5147316,16.2513603,antenna:type=mobile_phone;communication:4g=yes;communication:4g+=yes;communication:lte=yes;communication:mobile_phone=yes;location=roof;man_made=antenna;operator=T-Hrvatski Telekom;operator:MNC=01
+node/11450059179,43.5362499,16.3061318,communication:mobile_phone=yes;man_made=mast;tower:type=communication
